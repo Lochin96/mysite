@@ -76,6 +76,41 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
+// ---------- Bo'limlar scroll'da yumshoq paydo bo'ladi ----------
+document.addEventListener('DOMContentLoaded', function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || reduce) return; // bu holda bo'limlar oddiy ko'rinadi
+
+  function show(el) { el.classList.add('is-visible'); }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -10% 0px' });
+
+  document.querySelectorAll('section > .wrap').forEach(function (el) {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+
+  // Menyu havolasi bosilganda maqsad bo'lim darhol joyiga qo'yiladi,
+  // aks holda 16px siljish tufayli sahifa sarlavhadan biroz o'tib ketadi
+  function showNow(id) {
+    var target = id && document.getElementById(id);
+    var el = target && target.closest('.reveal');
+    if (!el || el.classList.contains('is-visible')) return;
+    el.style.transition = 'none';
+    show(el);
+    void el.offsetHeight;
+    el.style.transition = '';
+    io.unobserve(el);
+  }
+  showNow(decodeURIComponent(location.hash.slice(1)));
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { showNow(a.getAttribute('href').slice(1)); });
+  });
+});
+
 // ---------- Footerdagi yilni avtomatik ravishda joriy yilga yangilaydi ----------
 document.addEventListener('DOMContentLoaded', function () {
   var year = document.getElementById('year');

@@ -12,6 +12,7 @@
 - Qolgan bo'limlar: ko'k aksent `--accent #1565e0`, fon `#f6f7f9`, tizim shrifti (foydalanuvchi hozircha shunday qoldirishni so'ragan).
 - Yorug'/qorong'i mavzu bor (`data-theme` + localStorage); har bir yangi rang ikkala mavzu uchun `:root` o'zgaruvchisi sifatida yoziladi.
 - Telefonda (375px) ekran yon tomonga surilmasligi shart.
+- Jonlanish yengil va tez (≤0,5 s, ~16px siljish), kutubxonasiz (CSS + `IntersectionObserver`); `prefers-reduced-motion` yoqilganda o'chadi. Savol-javob — bittasi ochiq turadigan akkordeon (`<details name="faq">`).
 
 ## Texnik chegaralar
 - Faqat oddiy HTML + CSS + JS: `index.html`, `style.css`, `script.js` (foydalanuvchi so'rovi bilan ajratilgan). Framework, kutubxona, build vositasi yo'q.

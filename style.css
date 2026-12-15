@@ -437,6 +437,43 @@ h3 { margin: 0 0 8px; font-size: 20px; line-height: 1.3; }
 .contact .note { margin: 16px 0 0; font-size: 15px; }
 footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 
+/* ---------- Jonlanish (yengil va tez) ---------- */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+/* Sarlavha: sahifa ochilganda 3 qator ketma-ket chiqadi */
+.hero-title span { animation: rise-in .5s cubic-bezier(.2, .7, .2, 1) both; }
+.hero-title span:nth-child(2) { animation-delay: .08s; }
+.hero-title span:nth-child(3) { animation-delay: .16s; }
+
+/* Bo'limlar: ekranga kirganda pastdan ko'tariladi (.reveal sinfini script.js qo'yadi) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .2, 1);
+}
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Mijozlar fikri bloklari ham kartalar kabi ko'tariladi */
+.quote { transition: transform .15s ease, box-shadow .15s ease; }
+.quote:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+/* Savol-javob: javob ochilganda yengil tushib chiqadi */
+@keyframes faq-open {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+.faq details[open] p { animation: faq-open .2s ease-out; }
+
+/* "Harakatlarni kamaytirish" sozlamasi yoqilgan bo'lsa — jonlanish yo'q */
+@media (prefers-reduced-motion: reduce) {
+  .hero-title span, .faq details[open] p { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .card, .quote { transition: none; }
+  .card:hover, .quote:hover { transform: none; }
+}
+
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
   .hero { padding-bottom: 48px; }
