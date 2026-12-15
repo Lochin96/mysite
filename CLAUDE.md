@@ -19,9 +19,17 @@
 - Tashqi manba faqat Google Fonts. Yangi fayl yoki kutubxona qo'shishdan oldin so'ra.
 - Parol, kalit, token yoki shaxsiy ma'lumot fayllarga yozilmaydi.
 
+## Joylashtirish
+- Repo: https://github.com/Lochin96/mysite — ochiq (Public), shu fayl ham hammaga ko'rinadi.
+- Sayt: https://lochin96.github.io/mysite/ — GitHub Pages, `main` tarmog'ining ildiz papkasidan.
+- `main`ga push = internetdagi sayt ~1 daqiqada yangilanadi. Shuning uchun commit va push faqat foydalanuvchi so'raganda yoki rozilik berganda.
+- Commitlar yashirin email bilan: loyihaning git sozlamasida `user.email` = GitHub noreply manzili. Shaxsiy emailni commitga qo'yma.
+- `.gitignore`: `.env`, `.claude/` va keraksiz fayllar repoga kirmaydi.
+
 ## Ish qoidalari
 - Qurishdan oldin qisqa reja ko'rsat; katta o'zgarishni kichik qadamlarga bo'l.
 - Faqat so'ralgan narsani o'zgartir; "boshqa hech narsaga tegma" desa — tegma.
 - Ma'lumot to'qima: loyihalar, raqamlar, mijozlar faqat foydalanuvchidan olinadi.
 - Har o'zgarishdan keyin brauzerda kompyuter va telefon o'lchamida tekshir (`.claude/launch.json` dagi "site" serveri; file:// da script.js ishlamaydi).
 - Javoblar o'zbek tilida, qisqa: nima o'zgardi va nima tekshirildi.
+- Bo'limlar, qoidalar yoki ish tartibi o'zgarsa, shu faylni o'sha o'zgarish bilan birga yangila. Bir martalik voqealarni va koddan ko'rinib turgan narsalarni yozma; fayl qisqa qolsin.
