@@ -15,6 +15,7 @@
 
 ## Texnik chegaralar
 - Faqat oddiy HTML + CSS + JS: `index.html`, `style.css`, `script.js` (foydalanuvchi so'rovi bilan ajratilgan). Framework, kutubxona, build vositasi yo'q.
+- `style.css` yoki `script.js` o'zgarsa, `index.html` dagi `?v=N` versiya belgisini oshir (GitHub Pages keshi 10 daqiqa, aks holda brauzer eski faylni ishlatadi).
 - Tashqi manba faqat Google Fonts. Yangi fayl yoki kutubxona qo'shishdan oldin so'ra.
 - Parol, kalit, token yoki shaxsiy ma'lumot fayllarga yozilmaydi.
 
