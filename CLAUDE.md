@@ -2,7 +2,8 @@
 
 ## Loyiha
 - 1C bo'yicha biznes va moliyaviy analitik, tatbiq etuvchining bir sahifali sayti; o'quvchi — mijozlar (korxona rahbarlari, buxgalterlar).
-- Bo'limlar: menyu → Hero → Tajriba → Xizmatlar (5 ta alohida bo'lim) → Loyihalarim (kartochkalar, hozircha shablon) → Aloqa → footer.
+- Bo'limlar: menyu (yopishgan; telefonda ≤760px hamburger) → Hero → Tajriba → Xizmatlar (5 ta alohida bo'lim) → Loyihalarim (3 karta, rasm o'rni bilan, hozircha shablon) → Mijozlar fikri (3 blok, shablon) → Savol-javob (4 ta, `<details>`) → Aloqa → footer.
+- `[qavs]` ichidagi matnlar — foydalanuvchi o'zi to'ldiradigan joylar.
 - Aloqa: telefon +998 99 831 24 96, Telegram @LochinbekJuraqulov. Rasm: `assets/photo.jpg`.
 
 ## Uslub

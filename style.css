@@ -128,6 +128,26 @@ html { scroll-behavior: smooth; }
 .theme-toggle .icon-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+/* ---------- Hamburger tugmasi (faqat telefonda ko'rinadi) ---------- */
+.menu-toggle {
+  display: none;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--hero-ink);
+  background: transparent;
+  color: var(--hero-ink);
+  cursor: pointer;
+}
+.menu-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.menu-toggle svg { width: 20px; height: 20px; }
+.menu-toggle .icon-close { display: none; }
+.topnav.is-open .menu-toggle .icon-menu { display: none; }
+.topnav.is-open .menu-toggle .icon-close { display: block; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -340,6 +360,76 @@ h3 { margin: 0 0 8px; font-size: 20px; line-height: 1.3; }
 }
 .card p { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
 .card .tags { margin-top: auto; }
+.card-img {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 16px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--muted);
+  font-size: 14px;
+  object-fit: cover;
+}
+
+/* ---------- Mijozlar fikri ---------- */
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.quote {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+.quote::before {
+  content: "\201C";
+  font: 700 48px/0.8 Georgia, serif;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.quote blockquote { margin: 0 0 18px; }
+.quote blockquote p { margin: 0; font-size: 16px; }
+.quote figcaption { margin-top: auto; }
+.quote figcaption b { display: block; font-size: 15px; }
+.quote figcaption span { color: var(--muted); font-size: 14px; }
+
+/* ---------- Savol-javob ---------- */
+.faq {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.faq details + details { border-top: 1px solid var(--line); }
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  flex: none;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--accent);
+}
+.faq details[open] summary::after { content: "\2212"; }
+.faq summary:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; border-radius: 14px; }
+.faq details p { margin: 0; padding: 0 22px 20px; color: var(--muted); }
 
 /* ---------- Contact & footer ---------- */
 .contact { background: var(--surface); }
@@ -362,15 +452,29 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
   .service h3 { font-size: 21px; }
   .topnav-inner { height: 56px; }
   .topnav-right { gap: 12px; }
-  .menu { gap: 16px; }
-  .menu a { font-size: 13px; }
+  /* Telefonda menyu hamburger tugmasi ostida ochiladi (.js — script.js yuklanganda qo'yiladi) */
+  .menu-toggle { display: grid; }
+  .js .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 4px 16px 8px;
+    background: var(--hero-bg);
+    border-bottom: 1px solid var(--hero-line);
+    box-shadow: var(--shadow);
+  }
+  .js .topnav.is-open .menu { display: flex; }
+  .js .menu a { display: block; padding: 14px 0; font-size: 16px; border-bottom: 1px solid var(--hero-line); }
+  .js .menu li:last-child a { border-bottom: 0; }
+  .faq summary { padding: 16px 18px; font-size: 16px; }
+  .faq details p { padding: 0 18px 18px; }
   :target, [id] { scroll-margin-top: 72px; }
 }
-/* Juda tor ekranlarda ism yashiriladi (u hero bo'limida baribir ko'rinadi) */
 @media (max-width: 480px) {
-  .brand { display: none; }
-  .topnav-inner { justify-content: flex-end; }
-  .topnav-right { width: 100%; justify-content: space-between; }
   .hero-features { grid-template-columns: 1fr; row-gap: 20px; }
   .hero-features li { padding: 0 0 0 16px; border-left: 2px solid var(--hero-line); }
   .hero-features li:first-child, .hero-features li:nth-child(3) { padding-left: 16px; border-left: 2px solid var(--hero-line); }

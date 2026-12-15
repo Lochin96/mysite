@@ -18,9 +18,16 @@
     <div class="wrap topnav-inner">
       <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Lochin Juraqulov</a>
       <div class="topnav-right">
-        <ul class="menu">
+        <!-- Telefonda menyuni ochib-yopuvchi tugma (kompyuterda yashirin) -->
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Menyuni ochish" title="Menyuni ochish">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <ul class="menu" id="main-menu">
           <li><a href="#services">Xizmatlar</a></li>
           <li><a href="#projects">Loyihalarim</a></li>
+          <li><a href="#testimonials">Fikrlar</a></li>
+          <li><a href="#faq">Savol-javob</a></li>
           <li><a href="#contact">Aloqa</a></li>
         </ul>
         <button class="theme-toggle" type="button" aria-label="Qorong'i mavzuga o'tish" title="Qorong'i mavzuga o'tish">
@@ -154,30 +161,83 @@
 
   <!-- LOYIHALARIM -->
   <!-- Har bir kartochkadagi [ ... ] matnlarni o'zingizning haqiqiy loyihangiz ma'lumotlari bilan almashtiring.
-       Yangi loyiha qo'shish uchun bitta <article class="card"> ... </article> blokini nusxalang. -->
+       Yangi loyiha qo'shish uchun bitta <article class="card"> ... </article> blokini nusxalang.
+       Rasm qo'yish: <div class="card-img">[Rasm]</div> o'rniga <img class="card-img" src="assets/rasm-nomi.jpg" alt="Rasm tavsifi"> yozing. -->
   <section aria-labelledby="projects">
     <div class="wrap">
       <h2 id="projects">Loyihalarim</h2>
       <p class="section-lead">Turli sohadagi korxonalarda amalga oshirilgan ishlar.</p>
       <div class="cards">
         <article class="card">
+          <div class="card-img">[Rasm]</div>
           <p class="card-meta">[Soha]</p>
           <h3>[Loyiha nomi]</h3>
           <p>[Vazifa: mijoz nimani so'radi. Yechim: nima qilindi. Natija: nima o'zgardi.]</p>
           <ul class="tags"><li>[1C dasturi]</li></ul>
         </article>
         <article class="card">
+          <div class="card-img">[Rasm]</div>
           <p class="card-meta">[Soha]</p>
           <h3>[Loyiha nomi]</h3>
           <p>[Vazifa: mijoz nimani so'radi. Yechim: nima qilindi. Natija: nima o'zgardi.]</p>
           <ul class="tags"><li>[1C dasturi]</li></ul>
         </article>
         <article class="card">
+          <div class="card-img">[Rasm]</div>
           <p class="card-meta">[Soha]</p>
           <h3>[Loyiha nomi]</h3>
           <p>[Vazifa: mijoz nimani so'radi. Yechim: nima qilindi. Natija: nima o'zgardi.]</p>
           <ul class="tags"><li>[1C dasturi]</li></ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIJOZLAR FIKRI -->
+  <!-- [ ... ] matnlarni mijozlarning haqiqiy fikri bilan almashtiring (ularning roziligi bilan).
+       Fikrlar 2 ta bo'lsa, bitta <figure class="quote"> ... </figure> blokini o'chiring. -->
+  <section aria-labelledby="testimonials">
+    <div class="wrap">
+      <h2 id="testimonials">Mijozlar fikri</h2>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote><p>[Mijoz fikri: 2–3 jumla]</p></blockquote>
+          <figcaption><b>[Ism Familiya]</b><span>[Lavozimi, korxona nomi]</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>[Mijoz fikri: 2–3 jumla]</p></blockquote>
+          <figcaption><b>[Ism Familiya]</b><span>[Lavozimi, korxona nomi]</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>[Mijoz fikri: 2–3 jumla]</p></blockquote>
+          <figcaption><b>[Ism Familiya]</b><span>[Lavozimi, korxona nomi]</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAVOL-JAVOB -->
+  <!-- Har bir savol bosilganda ochiladi (<details>), JS kerak emas. -->
+  <section aria-labelledby="faq">
+    <div class="wrap">
+      <h2 id="faq">Savol-javob</h2>
+      <div class="faq">
+        <details>
+          <summary>Qaysi 1C dasturlari bilan ishlaysiz?</summary>
+          <p>1С: УНФ 3.0 (Управление нашей фирмой), 1С: Управление торговлей, 1С: Розница, 1С: ERP va 1С: Бухгалтерия для Узбекистана 3.0. Qaysi biri mos kelishini korxona faoliyatidan kelib chiqib birga aniqlaymiz.</p>
+        </details>
+        <details>
+          <summary>Qanday xizmatlar ko'rsatasiz?</summary>
+          <p>1C dasturlarini o'rnatish, joriy etish va qo'llab-quvvatlash; professional konsultatsiyalar; rahbar va buxgalterlarni o'qitish; biznesni dasturlarga moslab tizimlashtirish; savdo, distributsiya, ishlab chiqarish, ombor va xizmat ko'rsatish jarayonlarini avtomatlashtirish.</p>
+        </details>
+        <details>
+          <summary>O'qitish kimlar uchun?</summary>
+          <p>Korxona rahbarlari va buxgalterlari uchun — yuqoridagi 1C dasturlari bo'yicha amaliy mashg'ulotlar. [O'qitish formati: yakka yoki guruh, onlayn yoki korxonada] [Davomiyligi]</p>
+        </details>
+        <details>
+          <summary>Xizmat narxi qancha?</summary>
+          <p>[Narx yoki narx qanday belgilanishi] Aniq hisob uchun qo'ng'iroq qiling yoki Telegram orqali yozing.</p>
+        </details>
       </div>
     </div>
   </section>

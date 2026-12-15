@@ -44,6 +44,38 @@
   });
 })();
 
+// ---------- Telefondagi menyu (hamburger) ----------
+// "js" belgisi: JS ishlamasa, menyu yashirilmaydi (CSS shunga qaraydi)
+document.documentElement.classList.add('js');
+document.addEventListener('DOMContentLoaded', function () {
+  var nav = document.querySelector('.topnav');
+  var btn = document.querySelector('.menu-toggle');
+  if (!nav || !btn) return;
+
+  function setOpen(open) {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    var label = open ? 'Menyuni yopish' : 'Menyuni ochish';
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('title', label);
+  }
+
+  btn.addEventListener('click', function () {
+    setOpen(!nav.classList.contains('is-open'));
+  });
+  // Havola bosilganda menyu yopiladi va sahifa bo'limga silliq o'tadi
+  nav.querySelectorAll('.menu a').forEach(function (a) {
+    a.addEventListener('click', function () { setOpen(false); });
+  });
+  // Esc tugmasi yoki menyudan tashqariga bosish ham yopadi
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) { setOpen(false); btn.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.contains(e.target)) setOpen(false);
+  });
+});
+
 // ---------- Footerdagi yilni avtomatik ravishda joriy yilga yangilaydi ----------
 document.addEventListener('DOMContentLoaded', function () {
   var year = document.getElementById('year');
