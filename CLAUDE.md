@@ -26,6 +26,7 @@
 - `main`ga push = internetdagi sayt ~1 daqiqada yangilanadi. Shuning uchun commit va push faqat foydalanuvchi so'raganda yoki rozilik berganda.
 - Commitlar yashirin email bilan: loyihaning git sozlamasida `user.email` = GitHub noreply manzili. Shaxsiy emailni commitga qo'yma.
 - `.gitignore`: `.env`, `.claude/` va keraksiz fayllar repoga kirmaydi.
+- Belgilar: `assets/favicon.svg` (LJ), `assets/apple-touch-icon.png` (180×180). Havola kartasi: `assets/og-image.jpg` (1200×630) va `<head>`dagi `og:` teglar. Sayt manzili o'zgarsa `og:url` va `og:image` (to'liq manzil) yangilanadi; hero matni o'zgarsa og-image qayta chiziladi.
 
 ## Ish qoidalari
 - Qurishdan oldin qisqa reja ko'rsat; katta o'zgarishni kichik qadamlarga bo'l.

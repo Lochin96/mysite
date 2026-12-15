@@ -478,14 +478,14 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 @media (max-width: 760px) {
   .hero { padding-bottom: 48px; }
   .hero-grid { grid-template-columns: 1fr; gap: 8px; }
-  .hero-text { padding: 40px 0 8px; }
-  .hero-photo { justify-self: center; max-width: 280px; }
+  .hero-text { padding: 28px 0 8px; }
+  .hero-photo { justify-self: center; max-width: 240px; }
   .hero-features { grid-template-columns: 1fr 1fr; row-gap: 28px; margin-top: 40px; }
   .hero-features li:nth-child(3) { padding-left: 0; border-left: 0; }
   section { padding: 44px 0; }
   .service { padding: 36px 0; }
-  .service-grid { grid-template-columns: 1fr; gap: 8px; }
-  .service-num { font-size: 40px; }
+  .service-grid { grid-template-columns: 1fr; gap: 4px; }
+  .service-num { font-size: 28px; }
   .service h3 { font-size: 21px; }
   .topnav-inner { height: 56px; }
   .topnav-right { gap: 12px; }
@@ -510,6 +510,14 @@ footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
   .faq summary { padding: 16px 18px; font-size: 16px; }
   .faq details p { padding: 0 18px 18px; }
   :target, [id] { scroll-margin-top: 72px; }
+  /* Telefon uchun sayqal: ixchamroq kartalar, barmoqqa qulay ism havolasi */
+  .brand { min-height: 44px; }
+  .stats { gap: 12px; }
+  .stat { padding: 14px 18px; }
+  .stat b { font-size: 26px; }
+  .card { padding: 18px 18px 16px; }
+  .quote { padding: 18px; }
+  a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 @media (max-width: 480px) {
   .hero-features { grid-template-columns: 1fr; row-gap: 20px; }

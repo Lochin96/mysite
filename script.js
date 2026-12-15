@@ -15,6 +15,12 @@
   }
   function apply(theme) {
     root.setAttribute('data-theme', theme);
+    // Telefon brauzeri paneli rangi hero foniga mos bo'ladi (rang style.css dagi --hero-bg dan olinadi)
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      var bg = getComputedStyle(root).getPropertyValue('--hero-bg').trim();
+      if (bg) meta.setAttribute('content', bg);
+    }
     var btn = document.querySelector('.theme-toggle');
     if (btn) {
       var label = theme === 'dark' ? "Yorug' mavzuga o'tish" : "Qorong'i mavzuga o'tish";
