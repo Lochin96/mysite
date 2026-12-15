@@ -1,0 +1,25 @@
+# Lochin Juraqulov — shaxsiy vizitka sayt
+
+## Loyiha
+- 1C bo'yicha biznes va moliyaviy analitik, tatbiq etuvchining bir sahifali sayti; o'quvchi — mijozlar (korxona rahbarlari, buxgalterlar).
+- Bo'limlar: menyu → Hero → Tajriba → Xizmatlar (5 ta alohida bo'lim) → Loyihalarim (kartochkalar, hozircha shablon) → Aloqa → footer.
+- Aloqa: telefon +998 99 831 24 96, Telegram @LochinbekJuraqulov. Rasm: `assets/photo.jpg`.
+
+## Uslub
+- Taassurot: professional, axborot beruvchi, sodda. Matnlar o'zbek lotinida; 1C dastur nomlari ruscha (1С: УНФ 3.0 va h.k.).
+- Hero va menyu: kulrang-yashil fon `--hero-bg #d9dad2`, qora matn `#161614`; shriftlar Oswald (katta harflar) + Instrument Serif (kursiv).
+- Qolgan bo'limlar: ko'k aksent `--accent #1565e0`, fon `#f6f7f9`, tizim shrifti (foydalanuvchi hozircha shunday qoldirishni so'ragan).
+- Yorug'/qorong'i mavzu bor (`data-theme` + localStorage); har bir yangi rang ikkala mavzu uchun `:root` o'zgaruvchisi sifatida yoziladi.
+- Telefonda (375px) ekran yon tomonga surilmasligi shart.
+
+## Texnik chegaralar
+- Faqat oddiy HTML + CSS + JS: `index.html`, `style.css`, `script.js` (foydalanuvchi so'rovi bilan ajratilgan). Framework, kutubxona, build vositasi yo'q.
+- Tashqi manba faqat Google Fonts. Yangi fayl yoki kutubxona qo'shishdan oldin so'ra.
+- Parol, kalit, token yoki shaxsiy ma'lumot fayllarga yozilmaydi.
+
+## Ish qoidalari
+- Qurishdan oldin qisqa reja ko'rsat; katta o'zgarishni kichik qadamlarga bo'l.
+- Faqat so'ralgan narsani o'zgartir; "boshqa hech narsaga tegma" desa — tegma.
+- Ma'lumot to'qima: loyihalar, raqamlar, mijozlar faqat foydalanuvchidan olinadi.
+- Har o'zgarishdan keyin brauzerda kompyuter va telefon o'lchamida tekshir (`.claude/launch.json` dagi "site" serveri; file:// da script.js ishlamaydi).
+- Javoblar o'zbek tilida, qisqa: nima o'zgardi va nima tekshirildi.

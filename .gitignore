@@ -1,0 +1,22 @@
+# Maxfiy sozlamalar (parol, kalit, token)
+.env
+.env.*
+*.local
+
+# Claude Code'ning shu kompyuterga xos sozlamalari
+.claude/
+
+# Operatsion tizim xizmat fayllari
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Muharrir sozlamalari
+.vscode/
+.idea/
+*.swp
+
+# Loglar va vaqtinchalik fayllar
+*.log
+*.tmp
+node_modules/
